@@ -1,0 +1,226 @@
+/* ProductFilter.module.css */
+
+.bar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+/* ── Category tabs ── */
+.tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tab {
+  padding: 7px 18px;
+  border-radius: 20px;
+  border: 1.5px solid #e8cdd5;
+  background: #fff;
+  color: #9a7080;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.18s;
+}
+.tab:hover { border-color: #C0607A; color: #C0607A; }
+.tabActive {
+  background: #C0607A;
+  border-color: #C0607A;
+  color: #fff;
+  font-weight: 600;
+  align-items: center;
+}
+
+/* ── Right controls row ── */
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Search */
+.searchWrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  border: 1.5px solid #e8cdd5;
+  border-radius: 10px;
+  padding: 7px 12px;
+  flex: 1;
+  min-width: 160px;
+  color: #b08090;
+  transition: border-color 0.18s;
+}
+.searchWrap:focus-within { border-color: #C0607A; }
+.searchInput {
+  border: none;
+  outline: none;
+  font-size: 0.85rem;
+  color: #2d1a22;
+  background: transparent;
+  width: 100%;
+}
+.searchInput::placeholder { color: #c9aab3; }
+
+/* Sort select */
+.selectWrap {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: #fff;
+  border: 1.5px solid #e8cdd5;
+  border-radius: 10px;
+  padding: 7px 10px;
+  color: #b08090;
+  transition: border-color 0.18s;
+}
+.selectWrap:focus-within { border-color: #C0607A; }
+.select {
+  border: none;
+  outline: none;
+  font-size: 0.85rem;
+  color: #2d1a22;
+  background: transparent;
+  cursor: pointer;
+  padding-right: 4px;
+}
+
+/* Price toggle button */
+.priceToggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 10px;
+  border: 1.5px solid #e8cdd5;
+  background: #fff;
+  color: #9a7080;
+  font-size: 0.85rem;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.18s;
+  white-space: nowrap;
+}
+.priceToggle:hover { border-color: #C0607A; color: #C0607A; }
+.priceToggleActive { border-color: #C0607A; color: #C0607A; background: #fff4f7; }
+.priceToggleHasValue { border-color: #C0607A; color: #C0607A; }
+.dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: #C0607A;
+  position: absolute;
+  top: 5px; right: 5px;
+}
+
+/* Rating min */
+.ratingWrap {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+.ratingLabel {
+  font-size: 0.78rem;
+  color: #9a7080;
+  white-space: nowrap;
+}
+.ratingBtn {
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: 1.5px solid #e8cdd5;
+  background: #fff;
+  color: #9a7080;
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.ratingBtn:hover { border-color: #e8a838; color: #e8a838; }
+.ratingBtnActive { background: #fff8e7; border-color: #e8a838; color: #c07800; font-weight: 700; }
+
+/* Reset */
+.resetBtn {
+  padding: 7px 14px;
+  border-radius: 10px;
+  border: 1.5px solid #f4b8c8;
+  background: #fff0f4;
+  color: #C0607A;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.resetBtn:hover { background: #ffe0e8; }
+
+/* ── Price panel ── */
+.pricePanel {
+  background: #fff;
+  border: 1.5px solid #e8cdd5;
+  border-radius: 14px;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  animation: fadeIn 0.18s ease both;
+}
+@keyframes fadeIn { from { opacity:0; transform:translateY(-6px) } to { opacity:1; transform:none } }
+
+.pricePanelLabel {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #6b3f52;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.priceInputs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.priceInput {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1.5px solid #e8cdd5;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  color: #2d1a22;
+  background: #fdf7f9;
+  outline: none;
+  transition: border-color 0.18s;
+}
+.priceInput:focus { border-color: #C0607A; }
+.priceInput::placeholder { color: #c9aab3; font-size: 0.8rem; }
+
+.priceDash { color: #c9aab3; font-weight: 600; }
+
+/* Presets */
+.pricePresets {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.preset {
+  padding: 5px 14px;
+  border-radius: 20px;
+  border: 1.5px solid #e8cdd5;
+  background: #fdf7f9;
+  color: #9a7080;
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.preset:hover { border-color: #C0607A; color: #C0607A; }
+.presetActive { background: #C0607A; border-color: #C0607A; color: #fff; font-weight: 600; }
+
+@media (max-width: 640px) {
+  .controls { gap: 8px; }
+  .priceInputs { flex-direction: column; }
+  .priceDash { display: none; }
+}
